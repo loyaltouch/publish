@@ -9,6 +9,7 @@ body {
 
 h1 {
   animation: rainbow 1s ease 1s infinite forwards;
+  border: inset silver 8px;
 }
 
 .navbar {
