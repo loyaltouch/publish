@@ -12,6 +12,14 @@ h1 {
   border: inset silver 8px;
 }
 
+a {
+  color: aqua;
+}
+
+a:visited {
+  color: deepskyblue;
+}
+
 @keyframes rainbow {
   0% { color: red; }
   20% { color: yellow; }
