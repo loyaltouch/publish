@@ -1,33 +1,15 @@
 body {
   font-family: sans-serif;
   margin: auto;
-  max-width: 1280px;
+  max-width: 640px;
   color: white;
-  background: black;
+  background: url("animatedstar.png");
   text-align: center;
 }
 
 h1 {
   animation: rainbow 1s ease 1s infinite forwards;
   border: inset silver 8px;
-}
-
-.navbar {
-  background-color: #313236;
-  border-radius: 2px;
-  max-width: 800px;
-}
-
-.navbar a {
-  color: #aaa;
-  display: inline-block;
-  font-size: 15px;
-  padding: 10px;
-  text-decoration: none;
-}
-
-.navbar a:hover {
-  color: #ffffff;
 }
 
 @keyframes rainbow {
@@ -37,4 +19,34 @@ h1 {
   60% { color: cyan; }
   80% { color: blue; }
   100% { color: magenta; }
+}
+
+.marquee {
+  width:600px;
+  padding:0.5em 0;
+  overflow:hidden;
+  margin-bottom:10px;
+  position:relative;
+}
+
+.marquee p:after {
+  content:"";
+  white-space:nowrap;
+  padding-right:50px;
+}
+
+.marquee p {
+  margin:0;
+  padding-left:600px;
+  display:inline-block;
+  white-space:nowrap;
+  animation-name:marquee;
+  animation-timing-function:linear;
+  animation-duration:10s;
+  animation-iteration-count:infinite;
+}
+
+@keyframes marquee {
+  from   { transform: translate(0%);}
+  99%,to { transform: translate(-100%);}
 }
