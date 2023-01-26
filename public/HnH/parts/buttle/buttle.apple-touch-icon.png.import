@@ -2,15 +2,15 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/buttle.apple-touch-icon.png-ed635153c3adf5f428533199493e6363.stex"
+path="res://.import/Buttle.apple-touch-icon.png-19e8062efb93173e4c28daeb25347b9f.stex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://webbuild/buttle.apple-touch-icon.png"
-dest_files=[ "res://.import/buttle.apple-touch-icon.png-ed635153c3adf5f428533199493e6363.stex" ]
+source_file="res://webbuild/Buttle.apple-touch-icon.png"
+dest_files=[ "res://.import/Buttle.apple-touch-icon.png-19e8062efb93173e4c28daeb25347b9f.stex" ]
 
 [params]
 

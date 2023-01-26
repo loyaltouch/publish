@@ -2,15 +2,15 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/buttle.icon.png-c057d3200ee14ce3e4fe3a382d5e1b75.stex"
+path="res://.import/Buttle.icon.png-0f35acf8b6aa54b211a00eea41202686.stex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://webbuild/buttle.icon.png"
-dest_files=[ "res://.import/buttle.icon.png-c057d3200ee14ce3e4fe3a382d5e1b75.stex" ]
+source_file="res://webbuild/Buttle.icon.png"
+dest_files=[ "res://.import/Buttle.icon.png-0f35acf8b6aa54b211a00eea41202686.stex" ]
 
 [params]
 
